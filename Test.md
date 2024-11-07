@@ -1,1 +1,1 @@
-- [🧐 간단한 지라 사용법](https://efficacious-camel-96c.notion.site/JIRA-6c36cd04b68d480d8f9b94d71c9ac507?pvs=4)
+### [🧐 간단한 지라 사용법](https://efficacious-camel-96c.notion.site/JIRA-6c36cd04b68d480d8f9b94d71c9ac507?pvs=4)
