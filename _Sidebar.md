@@ -25,3 +25,6 @@
 - [🤔 좋은 개발 리더가 되기 위해 고민해 본 것들 - 혜원](https://efficacious-camel-96c.notion.site/9bc9b1fa0185474cacceb7275c04defc?pvs=4)
 - [🌀『처음 리더가 된 당신에게』리뷰 - 혜원](https://efficacious-camel-96c.notion.site/f22cf927b2d94490a7185176147123ce?pvs=4)
 - [📚 적극적인 코드 리뷰 문화를 위한 조금 특별한 스터디 도입기(LG 유플러스 아이들나라) - 혜원](https://efficacious-camel-96c.notion.site/LG-3eaaeb43ee734a2299628f644a9b8d7e?pvs=4)
+
+# Original
+- [🎓 대학원김선배 프로젝트 회고 - 혜원](https://velog.io/@leehyewon0531/%EB%8C%80%ED%95%99%EC%9B%90%EA%B9%80%EC%84%A0%EB%B0%B0-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
